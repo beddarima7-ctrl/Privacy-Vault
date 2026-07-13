@@ -1,0 +1,54 @@
+[
+    {
+        "id": 1,
+        "user": "rima",
+        "note": "gAAAAABqVBRHtK4317C_DD1qg4ZjxjatCHry5xrjwCwVJPxm7NfDyFcYQG1YhZamKv78qo_1gTxBGmvUkdStOR9zBP_gb8Kl2A==",
+        "category": "General",
+        "date": "12/07/2026 23:25",
+        "favorite": false,
+        "pinned": false,
+        "image": null,
+        "reminder": null,
+        "deleted": false,
+        "lock_password": null
+    },
+    {
+        "id": 2,
+        "user": "rima",
+        "note": "gAAAAABqVBSFWcGF6wNPtHYot8Qzjw29FFj3ENqNunTPdMik-iI1f8op_h4v11wr6Wc-app29QrOv69VBI0x1TRHXak6LOM2Dg==",
+        "category": "General",
+        "date": "12/07/2026 23:26",
+        "favorite": false,
+        "pinned": false,
+        "image": null,
+        "reminder": null,
+        "deleted": false,
+        "lock_password": null
+    },
+    {
+        "id": 3,
+        "user": "rima",
+        "note": "gAAAAABqVBbSRh7mYhj-QeGtYPxSvV2UVbfn4JEABhVGimvlvlrhKPtgeCEg_8LKuCaEjBxk5qSeqAqqqmHkqzARDQsqdttHKSUcFopGb1tIX_vJrIvr5WY=",
+        "category": "Work",
+        "date": "12/07/2026 23:36",
+        "favorite": false,
+        "pinned": false,
+        "image": null,
+        "reminder": null,
+        "deleted": false,
+        "lock_password": null
+    },
+    {
+        "id": 4,
+        "user": "rima",
+        "note": "gAAAAABqVBbeC-Eb8dAhhl8lxIydHBcP7AEUuJt5L-m_kyJxaGAe5oHs55DpYqR4koOAiDUHT3WrkKnOmr8Ej2hU7m4xrmxo7_GJgI_PYTFFNaaYFgwLFZo=",
+        "category": "Work",
+        "date": "12/07/2026 23:36",
+        "favorite": false,
+        "pinned": false,
+        "image": null,
+        "reminder": null,
+        "deleted": false,
+        "lock_password": null
+    }
+]
